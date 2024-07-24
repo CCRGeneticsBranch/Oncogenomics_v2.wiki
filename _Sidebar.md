@@ -1,6 +1,6 @@
-### Khanlab Document
+## Khanlab Document
 
-* #### [Data Sync](https://github.com/CCRGeneticsBranch/oncogenomics/wiki/1.-DataSync)
+* ### [Data Sync](https://github.com/CCRGeneticsBranch/oncogenomics/wiki/1.-DataSync)
 
 
 
